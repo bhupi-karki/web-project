@@ -124,11 +124,24 @@ tr:nth-child(even){
 form button{
     width: 40%;
     height: 3rem;
-    font-size: 1.5rem;
-    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    margin-top:1rem;
+    margin-left: auto;
+    margin-right: auto;
     border: none;
     background-color: blueviolet;
     color: white;   
+}
+form button:hover{
+    background-color: rgb(185, 127, 239);;
+}
+
+form label{
+    font-size: 1.5rem;
+}
+
+form input::placeholder{
+    font-size: 1.2rem;
 }
 
 footer{
@@ -137,4 +150,31 @@ footer{
     width:100%;
     color:white;
     font-size:1.5rem;
+}
+.brand{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+.box_model{
+    display:flex;
+    flex-direction:column;
+    align-items:center; 
+    gap:0;
+}
+.box_model h2{
+    margin:0;
+}
+.box{
+    margin:3rem;
+    width:40%;
+    height:20rem;
+    border:1px solid black;
+    padding:3rem;
+
+}
+article{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
 }
